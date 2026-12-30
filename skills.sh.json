@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "name": "feedready",
+  "title": "FeedReady UCP Compiler",
+  "homepage": "https://feedready.agiscorecard.com/",
+  "skills": [
+    {
+      "name": "feedready",
+      "path": "skills/feedready/SKILL.md"
+    }
+  ]
+}
